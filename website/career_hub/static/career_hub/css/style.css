@@ -217,6 +217,10 @@ header {
     font-size: clamp(14px, 1.3vw, 30px);
 }
 
+.project-container .project-info a {
+    font-size: clamp(14px, 1.3vw, 30px);
+}
+
 .project-container .project-image {
     grid-column: 2;
     display: flex;
