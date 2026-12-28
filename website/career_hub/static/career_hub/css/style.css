@@ -189,6 +189,7 @@ header {
     background-position: center bottom;
     background-repeat: no-repeat;
     padding: 10px;
+    margin-bottom: 20px;
     -webkit-filter: drop-shadow(2px 2px 10px rgba(0, 0, 0, 0.6)); /* Setting shadow round project container */
     filter: drop-shadow(2px 2px 10px rgba(0, 0, 0, 0.6)); /* Setting shadow round project container */
 }
