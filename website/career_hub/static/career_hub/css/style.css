@@ -213,6 +213,37 @@ header {
     text-align: left;
 } */
 
+.project-container .project-tags {
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.project-container .project-tags p{
+    font-size: clamp(14px, 1.3vw, 30px);
+    margin: 0px;
+}
+
+.project-container .tag-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-container .tag-item {
+    background-color: #5b5b5b;
+    color: black;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: clamp(1px, 1.3vw, 20px);
+    text-shadow: 1px 1px 1px black;
+}
+
 .project-container .project-info p {
     font-size: clamp(14px, 1.3vw, 30px);
 }

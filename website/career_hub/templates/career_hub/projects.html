@@ -30,6 +30,17 @@
 
                     <p><b>Technology:</b> {{ project.technology }}</p>
 
+                    {% if project.tags.all %}
+                        <div class = "project-tags">
+                            <p><b>Tags:</b></p>
+                            <ul class="tag-list">
+                                {% for tag in project.tags.all %}
+                                    <li class="tag-item">{{ tag.name }}</li>
+                                {% endfor %}
+                            </ul>
+                        </div>
+                    {% endif %}
+
                     {% if project.project_url %}
                         <a href="{{ project.project_url }}" target="_blank">
                             View Project
