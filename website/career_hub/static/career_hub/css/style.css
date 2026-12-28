@@ -9,7 +9,7 @@ body, html {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Montserrat', cursive;
+    font-family: 'Montserrat', cursive; 
 }
 
 .container {
@@ -47,9 +47,16 @@ header {
 .hero h1 {
     margin-top: 0;
     text-align: left;
-    font-size: clamp(40px, 3.6vw, 90px);
+    font-size: clamp(40px, 3.6vw, 90px); /* Adjusts font based on window size */
     color: #4f1f23;
 }
+.hero h1.proj-title {
+    margin-top: 0;
+    text-align: left;
+    font-size: clamp(40px, 3.6vw, 90px);
+    color: #aa875e;
+}
+
 
 .hero h2 {
     margin-top: 0;
@@ -94,6 +101,14 @@ header {
     text-align: left;
     font-size: 25px;
     color: #aa875e;
+    font-weight: bold;
+}
+
+.hero-content p.proj-p {
+    margin-top: 20px;
+    text-align: left;
+    font-size: 25px;
+    color: #4f1f23;
     font-weight: bold;
 }
 
@@ -161,16 +176,16 @@ header {
 .project-container {
     display: grid;
     border-radius: 20px;
-    grid-template-columns: minmax(0, 700px) 470px;
+    grid-template-columns: fit-content(600px) 470px;
     align-items: center;
-    column-gap: 20px;
+    column-gap: 10px;
     width: fit-content;
     background-color: #707070;
     padding: 10px;
 }
 
 .project-container .project-info {
-    padding-left: 100px;
+    padding-left: 30px;
     grid-column: 1;
     margin: 0px 0px 0px 0px;
     font-size: clamp(30px, 1.3vw, 30px);
